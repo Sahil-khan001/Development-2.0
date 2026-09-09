@@ -2,7 +2,7 @@ Mega Project --
 we gonna built it in MicroServices 
 
 in leetcode we have -- 
-ques and and we have to write code --
+ques and ans we have to write code --
 1. pre built function 
 2. pre built input 
 3. can code in multiple language 

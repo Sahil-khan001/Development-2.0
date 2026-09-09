@@ -59,7 +59,7 @@ const CreateProblem = async (req , res) => {
     }
 }
 
-const UpdateProblem = async (req , res)=>{
+const UpdateProblem = async (req , res)=>{ 
 
     const id = req.params.id ;
     const {title , description , difficulty , tags , visibleTestCases , hiddenTestCases , startCode , referenceSolution , problemCreator} = req.body;

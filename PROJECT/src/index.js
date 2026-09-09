@@ -16,7 +16,6 @@ app.use('/problem' , problemRouter);
 app.use('/submission' , submitRouter);
 
 const initializeConnection = async ()=>{
-
     try{
    await Promise.all([redisClient.connect() , main()]);
 
